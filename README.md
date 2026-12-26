@@ -1,39 +1,40 @@
-# new 
-# Loyiha Nomi:Dostonbek
+👋 Salom, men Dostonbek!
 
-Bu men haqimda qisqacha malumotlar.Yoshim 14 da hozirda HTML,CSS,TILDA,GIT kabi dasturlash websaytlarini tugatganman. 
-Yana ozimnish shaxsiy telegram botim ham bor uni ko'rish uchun menga murojat qilasiz.
+Bu men haqimda qisqacha ma'lumotlar. Hozirda 14 yoshdaman va HTML, CSS, Tilda, Git kabi texnologiyalarni o'rganib, dasturlash bo'yicha ilk loyihalarimni yakunlaganman. Shuningdek, o'zimning shaxsiy Telegram botim ham bor — uni ko'rish va sinab ko'rish uchun menga murojaat qilishingiz mumkin.
 
-## 🚀 Asosiy qoidalar
-* **1-qoida:** Harakatdan toxtama!
-* **2-qoida:** O'zingni kuchsiz deb bilma!
-* **3-qoida:** Hech qachontaslim bolma!
-* 🛠 Ishlatilgan texnologiyalar
-* HTML / CSS / GIT
-* Boshqa kutubxona yoki freymvorklar
+🚀 Asosiy qoidalarim
 
-## ⚙️ O'rnatish va ishga tushirish
+• 1-qoida: Harakatdan to'xtama!
+• 2-qoida: O'zingni kuchsiz deb bilma!
+• 3-qoida: Hech qachon taslim bo'lma!
+
+🛠 Ishlatilgan texnologiyalar
+
+• HTML / CSS
+• Git / GitHub
+• Tilda
+• Boshqa kutubxona va freymvorklar
+
+⚙️ O'rnatish va ishga tushirish
+
 Loyihani kompyuterga yuklab olish va ishga tushirish bosqichlari:
-
 1. Repozitoriyni klonlash:
-   ```bash
-   git clone https://github.com
-   ```
+bash
+git clone https://github.com/d60337636-source/new.git
+Koddan ehtiyotkorlik bilan foydalaning.
 2. Loyiha papkasiga kirish:
-   ```bash
-   cd new
-   ```
+bash
+cd new
+Koddan ehtiyotkorlik bilan foydalaning.
 3. Kerakli paketlarni o'rnatish va ishga tushirish:
-   ```bash
-   npm install
-   npm start
-   ```
+bash
+npm install
+npm start
+Koddan ehtiyotkorlik bilan foydalaning.
 
-## 👨‍💻 Muallif
-* **GitHub:** [@d60337636-source](https://github.com)
+👨‍💻 Muallif va bog'lanish
 
-* Aloqa uchun telefon number:+998 94 705 83 38
-
-*  https://t.me/boymurodovvvvvv1
-
+• GitHub: @d60337636-source
+• Telegram: @boymurodovvvvvv1
+• Telefon: +998 94 705 83 38
 
